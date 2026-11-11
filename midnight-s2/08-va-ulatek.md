@@ -9,7 +9,10 @@
 - Mythic - Tactyks: <https://www.youtube.com/watch?v=khgd47t-ONQ>
 ## Raid Plans
 - Heroic: <https://raidplan.io/plan/kwcjk4k2jf4bzj8r>
-- Mythic: <>
+- Mythic - P1: <https://raidplan.io/plan/pe9hyp276vqkkebw>
+- Mythic - P2: <https://raidplan.io/plan/fayu8gc5w8ewp397>
+- Mythic - Intermission: <https://raidplan.io/plan/qy4a7avqa22pufqt>
+- Mythic - P3: <>
 ## Assignments + Healing CDs
 - WoWUtils: <https://wowutils.com/viserio-cooldowns/planning?groupId=67c49b59cb1505173e3d6e0d>
 ## World Marker Reference
